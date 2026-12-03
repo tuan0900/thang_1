@@ -105,14 +105,19 @@ def file_canh_bao(dong_loi):
              f.write(f"Dong {cot_so}: {ma_loi}\n")
              f.write(f"  >> {dong}\n")
 
-         
+def main():
+    list_nhan_vien,loi=doc_file("nhan_vien.txt")
+    tom_tat_bo_phan=theo_bo_phan(list_nhan_vien)
+
+    if not list_nhan_vien:
+        print("Khong co du lieu hop le. Dung lai.")
+        return
+
+    
+    nhan_vien=theo_nhan_vien(list_nhan_vien)
+    bao_cao_theo_bo_phan(tom_tat_bo_phan,list_nhan_vien)
+    bao_cao_nhan_vien(nhan_vien)
+    file_canh_bao(loi)
 
 if __name__ == "__main__":
-    kq,loi=doc_file("nhan_vien.txt")
-    a=theo_bo_phan(kq)
-    print(f"{a}\n")
-
-    nv=theo_nhan_vien(kq)
-    bao_cao_theo_bo_phan(a,kq)
-    bao_cao_nhan_vien(nv)
-    file_canh_bao(loi)
+    main()

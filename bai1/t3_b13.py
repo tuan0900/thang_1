@@ -1,6 +1,6 @@
 s={1,2,3}
-s.update([4,5,6])
-print(s)
+s.update([4,5,6])  
+print(s) #{1,2,3,4,5,6}
 print("-"*50)
 # SET: khong trung lap, khong co thu tu
 ma_chuyen = ["VN-1546", "VJ-203", "VN-1546", "QH-112", "VJ-203"]

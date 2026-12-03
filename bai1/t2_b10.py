@@ -9,10 +9,6 @@ else:
 tong_tien = sum(tien)
 count = 0
 
-for i in tien:
-    if i > 10_000_000:
-        count += 1
-
 max_tien = max(tien)
 index_max = tien.index(max_tien)
 
@@ -21,6 +17,7 @@ print("-" * 34)
 
 for m,t in zip(ma,tien):
     if t > 10_000_000:
+        count += 1
         print(f"* {m:<10} {t:>20,} ")
 
     else:

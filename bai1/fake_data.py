@@ -35,7 +35,7 @@ def tao_don_hang(so_don, ngay_bat_dau):
 
 def ghi_csv(don_hang, ten_file):
     with open(ten_file, "w", newline="", encoding="utf-8-sig") as f:
-        ghi = csv.DictWriter(f, fieldnames=list(don_hang[0].keys()),delimiter="|")
+        ghi = csv.DictWriter(f, fieldnames=list(don_hang[0].keys()),delimiter=";")
         ghi.writeheader()
         ghi.writerows(don_hang)
 
